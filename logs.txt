@@ -543,3 +543,4 @@ credits depleted
 credits depleted
 [2026-12-13 17:09:30] ERROR: 402 Payment Required
 credits depleted
+[2026-12-14 16:59:17] ERROR: 403 Forbidden
